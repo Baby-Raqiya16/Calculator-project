@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+              text-align: center;
+    padding-top: 10%;
+    background: linear-gradient(0deg, pink, brown, maroon);
+    color: white;
+    height: 100%;
+    width: 100%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+        }
+    .cat{
+        width: 200px;
+    }
+    .back{
+        color: #a52a2a;
+        position: absolute;
+        left: 0px;
+        top: 0px;
+        margin-left: 30px;
+        margin-top: 10px;
+        border-radius: 10px;
+        border: none;
+        height: 30px;
+        width: 80px;
+    }
+    .button{
+          height: 30px;
+        width: 80px;
+        background-color: brown;
+        color: white;
+        border: none;
+        border-radius: 10px;
+    }
+    </style>
+</head>
+<body>
+    <button class="back" onclick=" window.location.href='cutee.html'"> Back </button>
+    <img src="https://i.pinimg.com/736x/ad/c3/64/adc364815a3342c8bbaad16d9eb47460.jpg" alt="image" class ="cat" id="cat">
+    <h1 id="demo">do you like me??</h1>
+    <button onclick="myImage()" id="yesbutton">Yes</button>
+    <button  onclick="myImage2()" id="button">No</button>
+    <script>
+
+        function myImage(){
+        document.getElementById('cat').src = "https://i.pinimg.com/736x/0c/d7/f6/0cd7f648b7ea5c7c3ce1d9f6a00cc070.jpg";
+        document.getElementById('demo').innerHTML='Aww, These are for you pookie !';
+        document.getElementById('button').remove('No');
+
+        
+        }
+        function myImage2(){
+            document.getElementById('cat').src = "https://i.pinimg.com/736x/33/98/5e/33985e564d141b4de5b445bb9c314a57.jpg";
+            document.getElementById('demo').innerHTML='Whyyyyyy?!!!';
+             document.getElementById('yesbutton').remove('No');
+        }
+        
+    </script>
+</body>
+</html>

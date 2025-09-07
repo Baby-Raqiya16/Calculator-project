@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="pr.css">
+</head>
+<body>
+    <h1 id="love">Do you love me??</h1>
+    <div class="buut">
+    <button
+        id="Yes"
+          onclick=" document.getElementById('love').innerHTML=`I Love you More babes`
+      ">Yes</button>
+    <button
+     id="No"
+     onclick=" document.getElementById('love').innerHTML=`Really???`
+
+     
+      "
+     >No</button>
+     </div>
+    <script src="pr.js">
+         const yesBtn = document.getElementById("yes");
+    const noBtn = document.getElementById("no");
+
+    noBtn.addEventListener("click", () => {
+      alert("Raqiya love you too 🫶🫶");
+      yesBtn.style.display = "none"; // hides the Yes button
+    })
+    yesBtn.addEventListener("click", () => {
+      alert("Raqiya love you too 🫶🫶");
+      noBtn.style.display = "none"; // hides the Yes button
+    })
+    ;
+    </script>
+</body>
+</html>
